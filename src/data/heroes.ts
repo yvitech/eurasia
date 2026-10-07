@@ -29,14 +29,9 @@ export const HEROES_DATA: Record<string, HeroConfig> = {
     title: "BRIDGING CONTINENTS & ENTERPRISES",
     description: "Connecting people, opportunities, and international experiences across borders.",
     primaryCta: {
-      label: "Explore Our Businesses",
-      href: "/business-verticals/",
+      label: "Our Story",
+      href: "/about/",
       variant: "gold",
-    },
-    secondaryCta: {
-      label: "Enquire Now",
-      href: "/enquire/",
-      variant: "outline",
     },
     scrollTargetId: "overview",
     theme: "default",
