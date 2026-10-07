@@ -1,0 +1,192 @@
+/**
+ * EURO ASIA GROUP DESIGN SYSTEM — CORE TOKENS
+ * Strict Semantic Token System
+ */
+
+:root {
+  /* ============================================================
+     1. BRAND COLOR FOUNDATION
+     ============================================================ */
+  --brand-navy: #071B5C;
+  --brand-navy-deep: #030B24;
+  --brand-navy-light: #0D2B88;
+  --brand-teal: #07879A;
+  --brand-teal-light: #0CA5BD;
+  --brand-teal-glow: rgba(7, 135, 154, 0.28);
+  --brand-gold: #F5A623;
+  --brand-gold-light: #FFBA42;
+  --brand-gold-glow: rgba(245, 166, 35, 0.24);
+  --brand-white: #FFFFFF;
+
+  /* Surfaces */
+  --bg-dark: #050816;
+  --bg-dark-elevated: #09112E;
+  --bg-dark-card: rgba(9, 17, 46, 0.7);
+  --bg-dark-surface: #0E1A45;
+  --bg-dark-translucent: rgba(5, 8, 22, 0.88);
+  --bg-soft: #F5F7FA;
+
+  /* Semantic Default Surfaces */
+  --color-bg: var(--bg-dark);
+  --color-surface: var(--bg-dark-elevated);
+  --color-surface-hover: #111E50;
+  
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: rgba(255, 255, 255, 0.78);
+  --color-text-muted: rgba(255, 255, 255, 0.52);
+  --color-text-inverse: #071B5C;
+
+  --color-border-subtle: rgba(255, 255, 255, 0.1);
+  --color-border-medium: rgba(255, 255, 255, 0.18);
+  --color-border-hover: rgba(7, 135, 154, 0.45);
+
+  /* ============================================================
+     1B. SEMANTIC COLOR TOKENS (PHASE 0 HIERARCHY)
+     ============================================================ */
+  --color-midnight: #050816;
+  --color-navy: #071B5C;
+  --color-navy-deep: #030B24;
+  --color-blue: #09112E;
+  --color-gold: #F5A623;
+  --color-teal: #07879A;
+  --color-white: #FFFFFF;
+  --color-muted: rgba(255, 255, 255, 0.65);
+
+  /* Light Section Semantics */
+  --light-bg: var(--bg-soft);
+  --light-surface: #FFFFFF;
+  --light-text-primary: #071B5C;
+  --light-text-secondary: #3D4A66;
+  --light-text-muted: #6B7894;
+  --light-border: rgba(7, 27, 92, 0.1);
+
+  /* ============================================================
+     2. LIQUID GLASS SYSTEM TOKENS (3-LEVEL HIERARCHY)
+     ============================================================ */
+  /* Level 1: Subtle Glass */
+  --glass-lvl1-bg: rgba(9, 17, 46, 0.45);
+  --glass-lvl1-border: rgba(255, 255, 255, 0.08);
+  --glass-lvl1-blur: 12px;
+
+  /* Level 2: Interactive Glass */
+  --glass-lvl2-bg: rgba(9, 17, 46, 0.7);
+  --glass-lvl2-border: rgba(255, 255, 255, 0.14);
+  --glass-lvl2-border-hover: rgba(7, 135, 154, 0.5);
+  --glass-lvl2-blur: 20px;
+
+  /* Level 3: Premium Floating Glass */
+  --glass-lvl3-bg: rgba(9, 17, 46, 0.88);
+  --glass-lvl3-border: rgba(255, 255, 255, 0.22);
+  --glass-lvl3-blur: 28px;
+  --glass-lvl3-shadow: 0 24px 60px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+
+  /* Legacy aliases for backward compatibility */
+  --glass-dark-bg: var(--glass-lvl2-bg);
+  --glass-dark-border: var(--glass-lvl2-border);
+  --glass-dark-border-hover: var(--glass-lvl2-border-hover);
+  --glass-dark-highlight: linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.02) 100%);
+  --glass-blur-sm: 12px;
+  --glass-blur-md: 20px;
+  --glass-blur-lg: 32px;
+
+  --glass-light-bg: rgba(255, 255, 255, 0.85);
+  --glass-light-border: rgba(7, 27, 92, 0.1);
+
+  --glass-accent-bg: rgba(7, 135, 154, 0.12);
+  --glass-accent-border: rgba(7, 135, 154, 0.35);
+
+  /* Motion Timings */
+  --motion-micro: 180ms;
+  --motion-interaction: 320ms;
+  --motion-reveal: 650ms;
+  --motion-transition: 900ms;
+
+  /* ============================================================
+     3. TYPOGRAPHY SYSTEM
+     ============================================================ */
+  --font-display: var(--font-space-grotesk), "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-body: var(--font-inter), "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --text-hero: clamp(3.2rem, 6.8vw, 6.2rem);
+  --text-h1: clamp(2.5rem, 5vw, 4.25rem);
+  --text-h2: clamp(2rem, 3.8vw, 3.25rem);
+  --text-h3: clamp(1.35rem, 2.2vw, 1.85rem);
+  --text-h4: clamp(1.1rem, 1.5vw, 1.35rem);
+  --text-body-lg: clamp(1.05rem, 1.2vw, 1.2rem);
+  --text-body: 1rem;
+  --text-body-sm: 0.875rem;
+  --text-caption: 0.75rem;
+
+  --tracking-tight: -0.03em;
+  --tracking-normal: -0.01em;
+  --tracking-wide: 0.04em;
+  --tracking-eyebrow: 0.18em;
+
+  --leading-none: 1;
+  --leading-tight: 1.1;
+  --leading-snug: 1.25;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.7;
+
+  /* ============================================================
+     4. COHERENT SPACING SCALE
+     ============================================================ */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+  --space-32: 8rem;     /* 128px */
+
+  /* Legacy aliases for backward compatibility */
+  --space-2xs: var(--space-1);
+  --space-xs: var(--space-2);
+  --space-sm: var(--space-3);
+  --space-md: var(--space-4);
+  --space-lg: var(--space-6);
+  --space-xl: var(--space-8);
+  --space-2xl: var(--space-12);
+  --space-3xl: var(--space-16);
+  --space-4xl: var(--space-24);
+  --space-5xl: var(--space-32);
+
+  /* Container */
+  --container-max-width: 1360px;
+  --container-pad-desktop: 3rem;  /* 48px */
+  --container-pad-tablet: 2rem;   /* 32px */
+  --container-pad-mobile: 1.25rem; /* 20px */
+
+  /* ============================================================
+     5. BORDER RADIUS
+     ============================================================ */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  /* ============================================================
+     6. ELEVATION & SHADOWS
+     ============================================================ */
+  --shadow-subtle: 0 4px 20px rgba(0, 0, 0, 0.2);
+  --shadow-card: 0 12px 36px rgba(0, 0, 0, 0.35);
+  --shadow-floating: 0 20px 50px rgba(0, 0, 0, 0.45);
+  --shadow-teal-glow: 0 0 35px rgba(7, 135, 154, 0.3);
+  --shadow-gold-glow: 0 0 35px rgba(245, 166, 35, 0.25);
+  --shadow-inner-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.15);
+
+  /* ============================================================
+     7. TRANSITIONS & TIMING
+     ============================================================ */
+  --ease-out-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-smooth: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 180ms;
+  --duration-normal: 280ms;
+  --duration-slow: 450ms;
+}
