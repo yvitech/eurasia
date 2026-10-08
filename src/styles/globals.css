@@ -1,5 +1,6 @@
 @import "./tokens.css";
 @import "./travel.css";
+@import "./charter.css";
 
 /* ============================================================
    1. BASE RESET & HTML / BODY
@@ -1335,6 +1336,28 @@ img, video {
 
 @media (min-width: 1024px) {
   .ea-office-grid-2x2 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-8);
+  }
+}
+
+/* 2x2 Business Verticals Matrix (Desktop: 2x2, Tablet: 2 cols, Mobile: 1 col) */
+.ea-verticals-grid-2x2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .ea-verticals-grid-2x2 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6);
+  }
+}
+
+@media (min-width: 1024px) {
+  .ea-verticals-grid-2x2 {
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-8);
   }

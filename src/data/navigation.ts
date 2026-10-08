@@ -35,6 +35,12 @@ export const MAIN_NAVIGATION: NavItem[] = [
         description: "Connecting healthcare access, medical travel facilitation, and wellness ecosystems.",
         badge: "Phase Preview",
       },
+      {
+        label: "Charter Flights",
+        href: "/business-verticals/charter-flights/",
+        description: "Private and group aviation solutions designed around your journey.",
+        badge: "New Vertical",
+      },
     ],
   },
   {
@@ -69,6 +75,7 @@ export const FOOTER_LINKS = {
     { label: "Travel & Tourism", href: "/business-verticals/travel/" },
     { label: "Education", href: "/business-verticals/education/" },
     { label: "Healthcare", href: "/business-verticals/healthcare/" },
+    { label: "Charter Flights", href: "/business-verticals/charter-flights/" },
   ],
   company: [
     { label: "About Us", href: "/about/" },

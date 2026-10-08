@@ -6,7 +6,7 @@ import { PageContainer } from "@/components/layout/PageContainer";
 import { Section } from "@/components/layout/Section";
 import { SectionHeading } from "@/components/layout/SectionHeading";
 import { FadeIn, SlideUp } from "@/components/animation/Reveal";
-import { Compass, GraduationCap, HeartPulse, ArrowRight, ShieldCheck } from "lucide-react";
+import { Compass, GraduationCap, HeartPulse, Plane, ArrowRight, ShieldCheck } from "lucide-react";
 import { BUSINESS_VERTICALS } from "@/data/verticals";
 
 export function EcosystemDiagram() {
@@ -14,6 +14,7 @@ export function EcosystemDiagram() {
     Compass,
     GraduationCap,
     HeartPulse,
+    Plane,
   };
 
   return (

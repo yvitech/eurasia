@@ -43,7 +43,7 @@ export function Footer() {
               }}
             >
               Connecting people, opportunities, and international experiences across
-              Travel & Tourism, Education, and Healthcare.
+              Travel & Tourism, Education, Healthcare, and Charter Flights.
             </p>
 
             <div

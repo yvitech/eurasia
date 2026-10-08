@@ -84,6 +84,7 @@ export default function EnquirePage() {
                     <option value="Travel & Tourism DMC">Travel & Tourism (Euro Asia DMC)</option>
                     <option value="Education Division">Education Division</option>
                     <option value="Healthcare Division">Healthcare Division</option>
+                    <option value="Charter Flights">Charter Flights</option>
                     <option value="Executive Partnerships">Executive Partnerships</option>
                   </select>
                 </div>

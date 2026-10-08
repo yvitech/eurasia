@@ -20,6 +20,7 @@ import {
   Compass,
   GraduationCap,
   HeartPulse,
+  Plane,
   ArrowRight,
   Globe,
   ShieldCheck,
@@ -34,6 +35,7 @@ export default function HomePage() {
     Compass,
     GraduationCap,
     HeartPulse,
+    Plane,
   };
 
   return (
@@ -241,25 +243,19 @@ export default function HomePage() {
       </Section>
 
       {/* ============================================================
-          SECTION 03 — THREE BUSINESS VERTICALS (EQUAL PILLARS BENTO)
+          SECTION 03 — BUSINESS VERTICALS (BALANCED 2x2 BENTO)
           ============================================================ */}
       <Section id="verticals-section" theme="deepNavy" spacing="spacious">
         <PageContainer>
           <SectionHeading
             eyebrow="Core Enterprise Portfolio"
-            title="Three Strategic Verticals."
+            title="Core Business Verticals."
             titleHighlight="One Group Standard."
             description="Our divisions deliver specialized capabilities while sharing unified institutional ethics and operational precision."
             align="center"
           />
 
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
-              gap: "2rem",
-            }}
-          >
+          <div className="ea-verticals-grid-2x2">
             {BUSINESS_VERTICALS.map((vertical, index) => {
               const Icon = iconMap[vertical.iconName] || Compass;
               const isVerified = vertical.verifiedStatus === "active";

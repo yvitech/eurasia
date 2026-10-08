@@ -111,6 +111,7 @@ export function CinematicHero({
           inset: "-20px",
           y: parallaxY,
           zIndex: 0,
+          willChange: "transform",
         }}
         initial={{ opacity: 0, scale: shouldReduceMotion ? 1 : 1.04 }}
         animate={{ opacity: 1, scale: 1 }}

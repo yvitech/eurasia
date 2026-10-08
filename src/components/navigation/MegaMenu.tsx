@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { Compass, GraduationCap, HeartPulse, ArrowRight } from "lucide-react";
+import { Compass, GraduationCap, HeartPulse, Plane, ArrowRight } from "lucide-react";
 import { BUSINESS_VERTICALS } from "@/data/verticals";
 
 interface MegaMenuProps {
@@ -24,6 +24,7 @@ export function MegaMenu({
     Compass: Compass,
     GraduationCap: GraduationCap,
     HeartPulse: HeartPulse,
+    Plane: Plane,
   };
 
   return (
@@ -67,7 +68,7 @@ export function MegaMenu({
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(3, 1fr)",
+            gridTemplateColumns: "repeat(4, 1fr)",
             gap: "1rem",
           }}
         >

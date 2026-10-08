@@ -1,0 +1,275 @@
+/* ============================================================
+   CHARTER FLIGHTS VERTICAL STYLES (HIGH PERFORMANCE 60-120FPS)
+   Euro Asia Group Premium Aviation Design System
+   ============================================================ */
+
+/* 1. INTRO HIGHLIGHT PILLARS */
+.ea-charter-pillars-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+  margin-top: 2.5rem;
+}
+
+@media (min-width: 640px) {
+  .ea-charter-pillars-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .ea-charter-pillars-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-6);
+  }
+}
+
+.ea-charter-pillar-card {
+  padding: 1.75rem;
+  border-radius: var(--radius-lg);
+  background: rgba(8, 14, 36, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 250ms ease, border-color 250ms ease, background-color 250ms ease, box-shadow 250ms ease;
+  position: relative;
+  overflow: hidden;
+  transform: translateZ(0);
+}
+
+.ea-charter-pillar-card:hover {
+  background: rgba(12, 22, 52, 0.9);
+  border-color: rgba(245, 166, 35, 0.35);
+  transform: translateY(-3px) translateZ(0);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* 2. SOLUTIONS BENTO GRID */
+.ea-charter-solutions-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .ea-charter-solutions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .ea-charter-solutions-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-8);
+  }
+}
+
+.ea-charter-solution-card {
+  padding: 2.5rem;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(135deg, rgba(10, 18, 44, 0.95) 0%, rgba(6, 12, 30, 0.95) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 280px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1), border-color 300ms ease, box-shadow 300ms ease;
+  text-decoration: none;
+  transform: translateZ(0);
+  will-change: transform;
+}
+
+.ea-charter-solution-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(245, 166, 35, 0.4), transparent);
+  opacity: 0;
+  transition: opacity 300ms ease;
+}
+
+.ea-charter-solution-card:hover {
+  background: linear-gradient(135deg, rgba(14, 25, 60, 0.98) 0%, rgba(8, 16, 40, 0.98) 100%);
+  border-color: rgba(245, 166, 35, 0.35);
+  transform: translateY(-4px) translateZ(0);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.4), 0 0 30px rgba(245, 166, 35, 0.12);
+}
+
+.ea-charter-solution-card:hover::before {
+  opacity: 1;
+}
+
+/* 3. VALUE BLOCKS (WHY CHARTER) */
+.ea-charter-values-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .ea-charter-values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .ea-charter-values-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.ea-charter-value-block {
+  padding: 2.25rem 1.75rem;
+  border-radius: var(--radius-xl);
+  background: rgba(8, 14, 36, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+  transition: transform 250ms ease, border-color 250ms ease, box-shadow 250ms ease;
+  display: flex;
+  flex-direction: column;
+  transform: translateZ(0);
+}
+
+.ea-charter-value-block:hover {
+  border-color: rgba(7, 135, 154, 0.4);
+  transform: translateY(-3px) translateZ(0);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
+}
+
+.ea-charter-value-num {
+  font-family: var(--font-display);
+  font-size: 2.25rem;
+  font-weight: 800;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.18);
+  margin-bottom: 1.25rem;
+  transition: color 250ms ease;
+}
+
+.ea-charter-value-block:hover .ea-charter-value-num {
+  color: var(--brand-gold);
+}
+
+/* 4. HOW IT WORKS CONNECTED PROCESS */
+.ea-charter-process-track {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  position: relative;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .ea-charter-process-track {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .ea-charter-process-track {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+  }
+}
+
+.ea-charter-process-card {
+  padding: 2rem 1.75rem;
+  border-radius: var(--radius-xl);
+  background: rgba(8, 14, 36, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+  transition: transform 250ms ease, border-color 250ms ease, background-color 250ms ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transform: translateZ(0);
+}
+
+.ea-charter-process-card:hover {
+  background: rgba(12, 22, 54, 0.95);
+  border-color: rgba(245, 166, 35, 0.35);
+  transform: translateY(-3px) translateZ(0);
+}
+
+.ea-charter-process-step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: rgba(245, 166, 35, 0.12);
+  border: 1px solid rgba(245, 166, 35, 0.3);
+  color: var(--brand-gold);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.875rem;
+  margin-bottom: 1.25rem;
+}
+
+/* 5. USE CASES BENTO */
+.ea-charter-usecases-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .ea-charter-usecases-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .ea-charter-usecases-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-6);
+  }
+}
+
+.ea-charter-usecase-card {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background: rgba(8, 14, 36, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 250ms ease, border-color 250ms ease, box-shadow 250ms ease;
+  display: flex;
+  flex-direction: column;
+  min-height: 240px;
+  transform: translateZ(0);
+}
+
+.ea-charter-usecase-card:hover {
+  border-color: rgba(7, 135, 154, 0.45);
+  transform: translateY(-4px) translateZ(0);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+}
+
+.ea-charter-usecase-thumb {
+  position: relative;
+  width: 100%;
+  height: 140px;
+  overflow: hidden;
+}
+
+.ea-charter-usecase-thumb-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 0%, rgba(8, 14, 36, 0.95) 100%);
+  z-index: 1;
+}
+
+.ea-charter-usecase-body {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1;
+}

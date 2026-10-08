@@ -140,6 +140,28 @@ export const HEROES_DATA: Record<string, HeroConfig> = {
     scrollTargetId: "healthcare-content",
     theme: "teal",
   },
+  charterFlights: {
+    id: "charter-flights",
+    page: "/business-verticals/charter-flights/",
+    image: "/images/heroes/charter-flights.jpg",
+    alt: "Euro Asia Group Charter Flights Premium Private Aviation",
+    eyebrow: "EURO ASIA GROUP • CHARTER FLIGHTS",
+    title: "Charter Flights",
+    description: "Private and group aviation solutions designed around your journey.",
+    primaryCta: {
+      label: "Plan Your Journey",
+      href: "#charter-content",
+      variant: "gold",
+      isScrollTarget: true,
+    },
+    secondaryCta: {
+      label: "Enquire Now",
+      href: "/enquire/",
+      variant: "outline",
+    },
+    scrollTargetId: "charter-content",
+    theme: "gold",
+  },
   globalPresence: {
     id: "globalPresence",
     page: "/global-presence/",

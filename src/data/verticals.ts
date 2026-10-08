@@ -7,7 +7,7 @@ export interface VerticalSummary {
   tagline: string;
   accentColor: string;
   accentGlow: string;
-  iconName: "Compass" | "GraduationCap" | "HeartPulse";
+  iconName: "Compass" | "GraduationCap" | "HeartPulse" | "Plane";
   verifiedStatus: "active" | "foundation_preview";
   highlightSummary: string;
   capabilities: string[];
@@ -74,6 +74,26 @@ export const BUSINESS_VERTICALS: VerticalSummary[] = [
       "Wellness & Medical Travel Support",
       "Specialized Patient Coordination",
       "Healthcare Network Collaboration",
+    ],
+  },
+  {
+    id: "charter-flights",
+    title: "Charter Flights",
+    slug: "charter-flights",
+    href: "/business-verticals/charter-flights/",
+    subtitle: "PREMIUM AVIATION",
+    tagline: "Private and group charter solutions designed around your schedule, destination, and travel requirements.",
+    accentColor: "var(--brand-gold)",
+    accentGlow: "rgba(245, 166, 35, 0.25)",
+    iconName: "Plane",
+    verifiedStatus: "foundation_preview",
+    highlightSummary:
+      "Private and group charter solutions designed around your schedule, destination, and travel requirements.",
+    capabilities: [
+      "Private Jet & Executive Charter",
+      "Group & Commercial Aviation",
+      "Corporate Travel Solutions",
+      "Specialist & Event Charters",
     ],
   },
 ];
