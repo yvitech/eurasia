@@ -45,46 +45,23 @@ export function MegaMenu({
         >
         <div
           style={{
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "space-between",
-            paddingBottom: "1rem",
             marginBottom: "1rem",
-            borderBottom: "1px solid rgba(255, 255, 255, 0.1)",
           }}
         >
-          <div>
-            <span className="eyebrow" style={{ fontSize: "0.6875rem" }}>
-              Euro Asia Group Portfolio
-            </span>
-            <h4
-              style={{
-                fontFamily: "var(--font-display)",
-                fontSize: "0.875rem",
-                fontWeight: 700,
-                color: "#FFFFFF",
-                marginTop: "0.2rem",
-              }}
-            >
-              Core Business Verticals
-            </h4>
-          </div>
-          <Link
-            href="/business-verticals/"
-            onClick={onClose}
+          <span className="eyebrow" style={{ fontSize: "0.6875rem" }}>
+            Euro Asia Group Portfolio
+          </span>
+          <h4
             style={{
-              fontSize: "0.75rem",
               fontFamily: "var(--font-display)",
-              color: "var(--brand-teal-light)",
-              display: "flex",
-              alignItems: "center",
-              gap: "0.25rem",
-              textDecoration: "none",
+              fontSize: "0.875rem",
+              fontWeight: 700,
+              color: "#FFFFFF",
+              marginTop: "0.2rem",
             }}
           >
-            <span>Overview</span>
-            <ArrowRight size={13} />
-          </Link>
+            Core Business Verticals
+          </h4>
         </div>
 
         <div

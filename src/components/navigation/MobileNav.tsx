@@ -97,8 +97,8 @@ export function MobileNav({ isOpen, onClose }: MobileNavProps) {
               <Image
                 src="/logo.png"
                 alt="Euro Asia Group"
-                width={294}
-                height={115}
+                width={842}
+                height={442}
                 priority
                 className="ea-brand-logo"
               />

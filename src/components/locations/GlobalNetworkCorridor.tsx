@@ -125,7 +125,7 @@ export function GlobalNetworkCorridor() {
             zIndex: 1,
           }}
         >
-          {/* Node 1: London */}
+          {/* Node 1: Netherlands */}
           <div
             style={{
               padding: "1.25rem",
@@ -143,7 +143,7 @@ export function GlobalNetworkCorridor() {
               </span>
             </div>
             <h4 style={{ fontFamily: "var(--font-display)", fontSize: "1.1rem", fontWeight: 700, color: "#FFFFFF", marginBottom: "0.25rem" }}>
-              London, UK
+              Amsterdam, Netherlands
             </h4>
             <p style={{ fontSize: "0.75rem", color: "rgba(255, 255, 255, 0.65)", lineHeight: 1.5, margin: 0 }}>
               Strategic Gateway &amp; European Cross-Border Direction

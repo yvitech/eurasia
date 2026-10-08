@@ -508,8 +508,8 @@ export default function HomePage() {
                     <Image
                       src="/logo.png"
                       alt="Euro Asia"
-                      width={294}
-                      height={115}
+                      width={842}
+                      height={442}
                       style={{ height: "40px", width: "auto", objectFit: "contain" }}
                     />
                     <div>
@@ -1189,7 +1189,7 @@ export default function HomePage() {
                   lineHeight: "1.5",
                 }}
               >
-                Direct regional presence in London, Hyderabad, Vietnam, and Bali.
+                Direct regional presence in the Netherlands, Hyderabad, Vietnam, and Bali.
               </p>
             </div>
 

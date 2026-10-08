@@ -175,7 +175,7 @@ export function TravelExperienceBento() {
                     marginBottom: "1rem",
                   }}
                 >
-                  Regional offices in Vietnam, Bali, London, and Hyderabad ensure direct contracting without third-party markups.
+                  Regional offices in Vietnam, Bali, the Netherlands, and Hyderabad ensure direct contracting without third-party markups.
                 </p>
                 <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
                   <span className="ea-travel-pill" style={{ fontSize: "0.625rem" }}>Direct Contracting</span>

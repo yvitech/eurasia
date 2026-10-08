@@ -42,7 +42,7 @@ export const GlobalReachPreview: React.FC = () => {
 
             <SlideUp delay={0.2}>
               <p className="text-base sm:text-lg text-slate-300 font-sans leading-relaxed">
-                Euro Asia Group’s business verticals are anchored by strategic operating hubs across the United Kingdom, India, and Southeast Asia. These verified corporate desks and ground units provide direct local execution for our international clients and partners.
+                Euro Asia Group’s business verticals are anchored by strategic operating hubs across the Netherlands, India, and Southeast Asia. These verified corporate desks and ground units provide direct local execution for our international clients and partners.
               </p>
             </SlideUp>
 
@@ -101,9 +101,9 @@ export const GlobalReachPreview: React.FC = () => {
                     <line x1="500" y1="0" x2="500" y2="500" stroke="rgba(255,255,255,0.08)" strokeDasharray="4 4" />
                     <line x1="750" y1="0" x2="750" y2="500" stroke="rgba(255,255,255,0.05)" strokeDasharray="4 4" />
 
-                    {/* Flight/Coordination curved trajectory lines connecting London -> Hyderabad -> Vietnam -> Bali */}
+                    {/* Flight/Coordination curved trajectory lines connecting Netherlands -> Hyderabad -> Vietnam -> Bali */}
                     <path
-                      d="M 485 165 Q 580 180 675 255"
+                      d="M 495 160 Q 580 180 675 255"
                       stroke="rgba(245, 158, 11, 0.4)"
                       strokeWidth="1.5"
                       strokeDasharray="6 6"

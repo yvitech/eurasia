@@ -27,8 +27,8 @@ export function Footer() {
               <Image
                 src="/logo.png"
                 alt="Euro Asia Group"
-                width={294}
-                height={115}
+                width={842}
+                height={442}
                 className="ea-brand-logo"
               />
             </Link>

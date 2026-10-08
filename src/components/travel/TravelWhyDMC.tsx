@@ -11,7 +11,7 @@ const WHY_PILLARS = [
     num: "01",
     title: "Local Intelligence",
     description:
-      "Direct operational desks across London, Vietnam, Bali, and Hyderabad eliminate intermediary markups and guarantee authentic local relationships.",
+      "Direct operational desks across the Netherlands, Vietnam, Bali, and Hyderabad eliminate intermediary markups and guarantee authentic local relationships.",
   },
   {
     num: "02",

@@ -9,11 +9,11 @@ export interface RegionalHub {
 
 export const REGIONAL_HUBS: RegionalHub[] = [
   {
-    city: "London",
-    country: "United Kingdom",
+    city: "Amsterdam",
+    country: "Netherlands",
     region: "Europe",
     role: "European Operations & Strategic Gateway",
-    coordinates: { x: 485, y: 165 },
+    coordinates: { x: 495, y: 160 },
     status: "active",
   },
   {
@@ -99,23 +99,22 @@ export const OFFICE_LOCATIONS: OfficeLocation[] = [
     mapTitle: "Google Maps location for Euro Asia Group Bali office",
   },
   {
-    id: "london",
+    id: "netherlands",
     number: "03",
-    name: "London",
-    city: "Southall",
-    country: "United Kingdom",
+    name: "Netherlands",
+    city: "Amsterdam",
+    country: "Netherlands",
     region: "EUROPE",
-    officeTitle: "London Office",
-    address: "86A High Street, Southall, England, UB1 3DB",
+    officeTitle: "Netherlands Office",
+    address: "Graaf Engelbrechtlaan 13, leidschendam. Amsterdam, Netherlands",
     addressLines: [
-      "86A High Street",
-      "Southall",
-      "England",
-      "UB1 3DB",
+      "Graaf Engelbrechtlaan 13",
+      "Leidschendam",
+      "Amsterdam, Netherlands",
     ],
     mapEmbedUrl:
-      "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.1375949684148!2d-0.3747885243926185!3d51.510691610464136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48760d543f119063%3A0x912acd555435fba0!2s86a%20High%20St%2C%20Southall%20UB1%203DB%2C%20UK!5e0!3m2!1sen!2sin!4v1791368624983!5m2!1sen!2sin",
-    mapTitle: "Google Maps location for Euro Asia Group London office",
+      "https://maps.google.com/maps?q=Graaf+Engelbrechtlaan+13,+Leidschendam,+Netherlands&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    mapTitle: "Google Maps location for Euro Asia Group Netherlands office",
   },
   {
     id: "hyderabad",
