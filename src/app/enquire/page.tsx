@@ -81,7 +81,9 @@ export default function EnquirePage() {
                     name="vertical"
                     className="ea-select"
                   >
-                    <option value="Travel & Tourism DMC">Travel & Tourism (Euro Asia DMC)</option>
+                    <option value="Travel & Tourism DMC">
+                      Travel &amp; Tourism (Euro Asia Travel &amp; Events DMC)
+                    </option>
                     <option value="Education Division">Education Division</option>
                     <option value="Healthcare Division">Healthcare Division</option>
                     <option value="Charter Flights">Charter Flights</option>

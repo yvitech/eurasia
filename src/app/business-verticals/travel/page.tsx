@@ -12,9 +12,9 @@ import { TravelWhyDMC } from "@/components/travel/TravelWhyDMC";
 import { TravelClosingCTA } from "@/components/travel/TravelClosingCTA";
 
 export const metadata: Metadata = constructMetadata({
-  title: "Travel & Tourism | Euro Asia Travel DMC",
+  title: "Travel & Tourism | Euro Asia Travel & Events DMC",
   description:
-    "Euro Asia Travel DMC delivers premier Destination Management Company services, bespoke leisure, corporate travel, and MICE operations across Europe and Asia.",
+    "Euro Asia Travel & Events DMC delivers premier Destination Management Company services, bespoke leisure, corporate travel, and MICE operations across Europe and Asia.",
   path: "/business-verticals/travel/",
 });
 

@@ -73,7 +73,7 @@ export function TravelClosingCTA() {
                   marginBottom: "2.5rem",
                 }}
               >
-                Partner with Euro Asia DMC for turnkey corporate travel, bespoke leisure itineraries,
+                Partner with Euro Asia Travel &amp; Events DMC for turnkey corporate travel, bespoke leisure itineraries,
                 and seamless international ground handling across the United Kingdom, Europe, and Asia.
               </p>
             </SlideUp>

@@ -110,7 +110,7 @@ export default function ContactPage() {
                         Telephone
                       </span>
                       <a
-                        href={`tel:${COMPANY_DATA.contact.phone}`}
+                        href={`tel:${COMPANY_DATA.contact.phone.replace(/\s+/g, "")}`}
                         style={{
                           color: "#FFFFFF",
                           fontFamily: "var(--font-display)",
@@ -121,6 +121,50 @@ export default function ContactPage() {
                       >
                         {COMPANY_DATA.contact.phone}
                       </a>
+                    </div>
+                  </div>
+
+                  <div style={{ display: "flex", alignItems: "flex-start", gap: "1rem" }}>
+                    <div
+                      style={{
+                        padding: "0.75rem",
+                        borderRadius: "12px",
+                        backgroundColor: "rgba(7, 135, 154, 0.2)",
+                        color: "var(--brand-teal-light)",
+                        flexShrink: 0,
+                      }}
+                    >
+                      <MapPin size={20} />
+                    </div>
+                    <div>
+                      <span
+                        style={{
+                          fontSize: "0.6875rem",
+                          textTransform: "uppercase",
+                          letterSpacing: "0.08em",
+                          color: "rgba(255, 255, 255, 0.5)",
+                          fontWeight: 700,
+                          display: "block",
+                          marginBottom: "0.25rem",
+                        }}
+                      >
+                        Head Office
+                      </span>
+                      <div
+                        style={{
+                          color: "#FFFFFF",
+                          fontFamily: "var(--font-display)",
+                          fontWeight: 600,
+                          fontSize: "0.9375rem",
+                          lineHeight: 1.5,
+                        }}
+                      >
+                        Euro Asia Travel &amp; Events DMC
+                        <br />
+                        <span style={{ fontWeight: 400, color: "rgba(255, 255, 255, 0.8)" }}>
+                          {COMPANY_DATA.contact.address}
+                        </span>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -223,7 +267,9 @@ export default function ContactPage() {
                     className="ea-select"
                   >
                     <option value="General Corporate Inquiry">General Corporate Inquiry</option>
-                    <option value="Travel & Tourism DMC Request">Travel & Tourism (Euro Asia DMC)</option>
+                    <option value="Travel & Tourism DMC Request">
+                      Travel &amp; Tourism (Euro Asia Travel &amp; Events DMC)
+                    </option>
                     <option value="Education Division Interest">Education Division</option>
                     <option value="Healthcare Division Interest">Healthcare Division</option>
                     <option value="Strategic Partnership Proposal">Strategic Partnership Proposal</option>

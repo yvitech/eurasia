@@ -69,7 +69,7 @@ export function ThreeVerticalsShowcase() {
                   {/* Background Destination Image */}
                   <Image
                     src="/images/heroes/travel.jpg"
-                    alt="Euro Asia Travel DMC Destination Operations"
+                    alt="Euro Asia Travel & Events DMC Destination Operations"
                     fill
                     sizes="(max-width: 1024px) 100vw, 65vw"
                     style={{ objectFit: "cover", objectPosition: "center 30%", zIndex: 0 }}
@@ -131,7 +131,7 @@ export function ThreeVerticalsShowcase() {
                         marginBottom: "1.75rem",
                       }}
                     >
-                      Euro Asia Travel DMC specializes in leisure journeys, bespoke VIP itineraries,
+                      Euro Asia Travel &amp; Events DMC specializes in leisure journeys, bespoke VIP itineraries,
                       high-touch corporate travel, and full-scale M.I.C.E. ground handling across
                       iconic European and Asian destinations.
                     </p>

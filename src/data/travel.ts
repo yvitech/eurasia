@@ -5,12 +5,12 @@ export interface TravelService {
 }
 
 export const TRAVEL_DMC_DATA = {
-  brandName: "Euro Asia Travel DMC",
+  brandName: "Euro Asia Travel & Events DMC",
   positioning: "Destination Management Company (DMC)",
   experienceYears: "14+",
   headline: "Personalized Travel Experiences Built on 14+ Years of Industry Trust",
   description:
-    "Euro Asia Travel DMC delivers comprehensive ground handling, bespoke leisure programs, high-touch corporate travel, and seamless M.I.C.E. solutions across world-renowned destinations.",
+    "Euro Asia Travel & Events DMC delivers comprehensive ground handling, bespoke leisure programs, high-touch corporate travel, and seamless M.I.C.E. solutions across world-renowned destinations.",
   pillars: [
     { title: "Excellence", description: "Rigorous operational standards for every itinerary." },
     { title: "Trust", description: "Dependable execution built over 14+ years of industry leadership." },
@@ -66,5 +66,5 @@ export const TRAVEL_DMC_DATA = {
       description: "White-glove concierge arrangements, private charters, and exclusive access.",
     },
   ] as TravelService[],
-  keyHubs: ["Vietnam", "Bali", "Netherlands", "Hyderabad"],
+  keyHubs: ["Vietnam", "Bali", "Netherlands", "Hyderabad", "Japan"],
 };

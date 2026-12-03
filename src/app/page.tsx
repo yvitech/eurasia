@@ -517,7 +517,7 @@ export default function HomePage() {
                           color: "#FFFFFF",
                         }}
                       >
-                        Euro Asia Travel DMC
+                        Euro Asia Travel &amp; Events DMC
                       </div>
                       <div
                         style={{
@@ -1164,7 +1164,7 @@ export default function HomePage() {
                   marginBottom: "0.5rem",
                 }}
               >
-                4
+                5
               </span>
               <span
                 style={{
@@ -1185,7 +1185,7 @@ export default function HomePage() {
                   lineHeight: "1.5",
                 }}
               >
-                Direct regional presence in the Netherlands, Hyderabad, Vietnam, and Bali.
+                Direct regional presence in the Netherlands, Hyderabad, Vietnam, Bali, and Japan.
               </p>
             </div>
 

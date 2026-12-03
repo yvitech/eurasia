@@ -11,7 +11,7 @@ const WHY_PILLARS = [
     num: "01",
     title: "Local Intelligence",
     description:
-      "Direct operational desks across the Netherlands, Vietnam, Bali, and Hyderabad eliminate intermediary markups and guarantee authentic local relationships.",
+      "Direct operational desks across the Netherlands, Vietnam, Bali, Hyderabad, and Japan eliminate intermediary markups and guarantee authentic local relationships.",
   },
   {
     num: "02",
@@ -47,7 +47,7 @@ export function TravelWhyDMC() {
           eyebrow="THE EURO ASIA ADVANTAGE"
           eyebrowColor="gold"
           title="Why Global Partners Choose"
-          titleHighlight="Euro Asia Travel DMC."
+          titleHighlight="Euro Asia Travel & Events DMC."
           description="Our destination handling model is engineered to provide travel designers, corporate planners, and discerning travelers complete confidence."
         />
 

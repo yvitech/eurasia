@@ -7,6 +7,7 @@ export interface CompanyInfo {
   contact: {
     email: string;
     phone: string;
+    address: string;
     inquiryNotice: string;
   };
 }
@@ -26,8 +27,9 @@ export const COMPANY_DATA: CompanyInfo = {
     "Sustainable Growth",
   ],
   contact: {
-    email: "info@euroasiagroup.com",
-    phone: "+44 20 0000 0000",
+    email: "venkat@euroasiatravelandevents.com",
+    phone: "+91 85000 65069",
+    address: "HNo. 9-6/3, 596/77, Road #1, Banjara Hills, Hyderabad – 500034",
     inquiryNotice: "Direct corporate inquiries and partnership correspondence.",
   },
 };

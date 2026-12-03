@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowUpRight, Mail, Phone } from "lucide-react";
+import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
 import { FOOTER_LINKS, PRIMARY_CTA } from "@/data/navigation";
 import { COMPANY_DATA } from "@/data/company";
 import { Button } from "@/components/ui/Button";
@@ -56,12 +56,29 @@ export function Footer() {
               }}
             >
               <div style={{ display: "flex", alignItems: "center", gap: "0.5rem" }}>
-                <Mail size={14} style={{ color: "var(--brand-teal-light)" }} />
-                <span>{COMPANY_DATA.contact.email}</span>
+                <Mail size={14} style={{ color: "var(--brand-teal-light)", flexShrink: 0 }} />
+                <a
+                  href={`mailto:${COMPANY_DATA.contact.email}`}
+                  style={{ color: "inherit", textDecoration: "none" }}
+                >
+                  {COMPANY_DATA.contact.email}
+                </a>
               </div>
               <div style={{ display: "flex", alignItems: "center", gap: "0.5rem" }}>
-                <Phone size={14} style={{ color: "var(--brand-teal-light)" }} />
-                <span>{COMPANY_DATA.contact.phone}</span>
+                <Phone size={14} style={{ color: "var(--brand-teal-light)", flexShrink: 0 }} />
+                <a
+                  href={`tel:${COMPANY_DATA.contact.phone.replace(/\s+/g, "")}`}
+                  style={{ color: "inherit", textDecoration: "none" }}
+                >
+                  {COMPANY_DATA.contact.phone}
+                </a>
+              </div>
+              <div style={{ display: "flex", alignItems: "flex-start", gap: "0.5rem" }}>
+                <MapPin
+                  size={14}
+                  style={{ color: "var(--brand-teal-light)", flexShrink: 0, marginTop: "0.2rem" }}
+                />
+                <span>{COMPANY_DATA.contact.address}</span>
               </div>
             </div>
           </div>

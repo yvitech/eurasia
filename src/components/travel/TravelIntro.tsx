@@ -36,7 +36,7 @@ export function TravelIntro() {
               <p className="ea-travel-intro__body" style={{ marginBottom: "1.75rem" }}>
                 True destination management transcends basic reservations. It is the art of curating
                 seamless passage across cultures, landscapes, and high-stakes engagements. Backed by
-                over 14 years of direct operations across Europe and Asia, Euro Asia Travel DMC
+                over 14 years of direct operations across Europe and Asia, Euro Asia Travel &amp; Events DMC
                 coordinates every private transfer, premium accommodation allotment, VIP entry, and
                 multilingual specialist with exacting discretion and end-to-end reliability.
               </p>

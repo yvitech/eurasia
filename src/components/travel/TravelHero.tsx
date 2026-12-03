@@ -46,7 +46,7 @@ export function TravelHero() {
     <section
       ref={containerRef}
       className="ea-travel-hero"
-      aria-label="Euro Asia Travel DMC Hero"
+      aria-label="Euro Asia Travel & Events DMC Hero"
     >
       {/* 1. Cinematic Background Image */}
       <motion.div
@@ -83,7 +83,7 @@ export function TravelHero() {
         >
           <span className="ea-travel-pill ea-travel-pill--gold">
             <span style={{ width: 6, height: 6, borderRadius: "50%", backgroundColor: "var(--brand-gold)" }} />
-            EURO ASIA DMC
+            EURO ASIA TRAVEL &amp; EVENTS DMC
           </span>
         </motion.div>
 
@@ -106,7 +106,7 @@ export function TravelHero() {
           variants={itemVariants}
           className="ea-travel-hero__desc"
         >
-          Euro Asia Travel DMC delivers comprehensive ground handling, high-touch corporate travel,
+          Euro Asia Travel &amp; Events DMC delivers comprehensive ground handling, high-touch corporate travel,
           and bespoke leisure programs backed by 14+ years of specialized destination operations and
           uncompromising international execution.
         </motion.p>

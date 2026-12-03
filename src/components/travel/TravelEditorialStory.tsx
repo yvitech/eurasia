@@ -76,7 +76,7 @@ export function TravelEditorialStory() {
                 </p>
                 <div style={{ borderTop: "1px solid rgba(255, 255, 255, 0.1)", paddingTop: "1.25rem" }}>
                   <div style={{ fontSize: "0.8125rem", fontWeight: 700, color: "#FFFFFF", fontFamily: "var(--font-display)" }}>
-                    Euro Asia DMC Operations
+                    Euro Asia Travel &amp; Events DMC Operations
                   </div>
                   <div style={{ fontSize: "0.75rem", color: "rgba(255, 255, 255, 0.6)", marginTop: "0.2rem" }}>
                     Specialized Destination Desks: Bali &amp; Southeast Asia

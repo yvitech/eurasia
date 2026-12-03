@@ -40,6 +40,14 @@ export const REGIONAL_HUBS: RegionalHub[] = [
     coordinates: { x: 775, y: 340 },
     status: "active",
   },
+  {
+    city: "Tokyo",
+    country: "Japan",
+    region: "Asia",
+    role: "East Asia Ground Operations & Partner Desk",
+    coordinates: { x: 845, y: 205 },
+    status: "active",
+  },
 ];
 
 export interface OfficeLocation {
@@ -52,6 +60,7 @@ export interface OfficeLocation {
   officeTitle: string;
   address: string;
   addressLines: string[];
+  phone?: string;
   mapEmbedUrl: string;
   mapTitle: string;
   googleMapsUrl?: string;
@@ -125,16 +134,34 @@ export const OFFICE_LOCATIONS: OfficeLocation[] = [
     region: "ASIA",
     officeTitle: "Hyderabad Office",
     address:
-      "H. No. 9-6-3596/77/4, 77/4, Naveen Nagar, Banjara Hills, Hyderabad, India",
+      "HNo. 9-6/3, 596/77, Road #1, Banjara Hills, Hyderabad – 500034, India",
     addressLines: [
-      "H. No. 9-6-3596/77/4",
-      "77/4, Naveen Nagar",
-      "Banjara Hills",
-      "Hyderabad",
+      "HNo. 9-6/3, 596/77",
+      "Road #1, Banjara Hills",
+      "Hyderabad – 500034",
       "India",
     ],
     mapEmbedUrl:
       "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7613.9565680556925!2d78.44216812521714!3d17.412829775165857!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb973862ad0d91%3A0x6aa1256f705ad4e8!2sNaveen%20Nagar%2C%20Banjara%20Hills%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1791368775138!5m2!1sen!2sin",
     mapTitle: "Google Maps location for Euro Asia Group Hyderabad office",
+  },
+  {
+    id: "japan",
+    number: "05",
+    name: "Japan",
+    city: "Tokyo",
+    country: "Japan",
+    region: "ASIA",
+    officeTitle: "Japan Office",
+    address: "2-2-42 Harumi, Chuo-ku, Tokyo 104-0053, Japan",
+    addressLines: [
+      "2-2-42 Harumi, Chuo-ku",
+      "Tokyo 104-0053",
+      "Japan",
+    ],
+    phone: "+81-3-5858-5838",
+    mapEmbedUrl:
+      "https://maps.google.com/maps?q=2-2-42+Harumi,+Chuo-ku,+Tokyo+104-0053,+Japan&t=&z=15&ie=UTF8&iwloc=&output=embed",
+    mapTitle: "Google Maps location for Euro Asia Group Japan office",
   },
 ];

@@ -3,7 +3,7 @@
 import React from "react";
 import { OfficeLocation } from "@/data/locations";
 import { GoogleMapEmbed } from "@/components/locations/GoogleMapEmbed";
-import { MapPin } from "lucide-react";
+import { MapPin, Phone } from "lucide-react";
 
 export interface LocationCardProps {
   location: OfficeLocation;
@@ -161,6 +161,30 @@ export function LocationCard({ location }: LocationCardProps) {
             <span key={line}>{line}</span>
           ))}
         </address>
+
+        {location.phone && (
+          <div
+            style={{
+              marginTop: "0.65rem",
+              display: "flex",
+              alignItems: "center",
+              gap: "0.45rem",
+              fontSize: "0.875rem",
+              color: "rgba(255, 255, 255, 0.85)",
+            }}
+          >
+            <Phone size={13} style={{ color: "var(--brand-teal-light)", flexShrink: 0 }} />
+            <a
+              href={`tel:${location.phone.replace(/[^+\d]/g, "")}`}
+              style={{
+                color: "inherit",
+                textDecoration: "none",
+              }}
+            >
+              Tel: {location.phone}
+            </a>
+          </div>
+        )}
 
         {location.googleMapsUrl && (
           <div style={{ marginTop: "1rem" }}>

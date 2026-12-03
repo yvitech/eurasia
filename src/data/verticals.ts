@@ -26,7 +26,7 @@ export const BUSINESS_VERTICALS: VerticalSummary[] = [
     iconName: "Compass",
     verifiedStatus: "active",
     highlightSummary:
-      "Euro Asia Travel DMC specializes in leisure, corporate travel, MICE, bespoke itineraries, and full ground operations across global destinations.",
+      "Euro Asia Travel & Events DMC specializes in leisure, corporate travel, MICE, bespoke itineraries, and full ground operations across global destinations.",
     capabilities: [
       "Corporate Travel & M.I.C.E.",
       "Hotels, Apartments & Accommodations",

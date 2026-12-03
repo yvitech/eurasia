@@ -14,7 +14,7 @@ import { ArrowRight, Mail } from "lucide-react";
 export const metadata: Metadata = constructMetadata({
   title: "Global Presence | Euro Asia Group",
   description:
-    "A connected operational network across strategic locations in Europe and Asia: Netherlands, Vietnam, Bali, and Hyderabad.",
+    "A connected operational network across strategic locations in Europe and Asia: Netherlands, Vietnam, Bali, Hyderabad, and Japan.",
   path: "/global-presence/",
 });
 

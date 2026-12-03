@@ -42,7 +42,7 @@ export const GlobalReachPreview: React.FC = () => {
 
             <SlideUp delay={0.2}>
               <p className="text-base sm:text-lg text-slate-300 font-sans leading-relaxed">
-                Euro Asia Group’s business verticals are anchored by strategic operating hubs across the Netherlands, India, and Southeast Asia. These verified corporate desks and ground units provide direct local execution for our international clients and partners.
+                Euro Asia Group’s business verticals are anchored by strategic operating hubs across the Netherlands, India, Southeast Asia, and Japan. These verified corporate desks and ground units provide direct local execution for our international clients and partners.
               </p>
             </SlideUp>
 
@@ -101,7 +101,7 @@ export const GlobalReachPreview: React.FC = () => {
                     <line x1="500" y1="0" x2="500" y2="500" stroke="rgba(255,255,255,0.08)" strokeDasharray="4 4" />
                     <line x1="750" y1="0" x2="750" y2="500" stroke="rgba(255,255,255,0.05)" strokeDasharray="4 4" />
 
-                    {/* Flight/Coordination curved trajectory lines connecting Netherlands -> Hyderabad -> Vietnam -> Bali */}
+                    {/* Flight/Coordination curved trajectory lines connecting Netherlands -> Hyderabad -> Vietnam -> Bali -> Tokyo */}
                     <path
                       d="M 495 160 Q 580 180 675 255"
                       stroke="rgba(245, 158, 11, 0.4)"
@@ -119,6 +119,13 @@ export const GlobalReachPreview: React.FC = () => {
                     <path
                       d="M 745 270 Q 760 305 775 340"
                       stroke="rgba(59, 130, 246, 0.4)"
+                      strokeWidth="1.5"
+                      strokeDasharray="6 6"
+                      fill="none"
+                    />
+                    <path
+                      d="M 745 270 Q 800 225 845 205"
+                      stroke="rgba(20, 184, 166, 0.4)"
                       strokeWidth="1.5"
                       strokeDasharray="6 6"
                       fill="none"
@@ -166,11 +173,11 @@ export const GlobalReachPreview: React.FC = () => {
                   <div className="flex items-center gap-2">
                     <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
                     <span className="text-xs font-mono tracking-wider text-slate-300 uppercase">
-                      Network Active • 4 Key Hubs
+                      Network Active • {REGIONAL_HUBS.length} Key Hubs
                     </span>
                   </div>
                   <span className="text-[11px] font-mono text-slate-400 bg-white/[0.04] px-2.5 py-1 rounded-md border border-white/5">
-                    UK • India • SE Asia
+                    Europe • India • SE &amp; East Asia
                   </span>
                 </div>
 
