@@ -78,12 +78,11 @@ export function GlobalPresenceHero() {
           position: "absolute",
           top: "10%",
           right: "15%",
-          width: "420px",
-          height: "300px",
+          width: "520px",
+          height: "380px",
           borderRadius: "50%",
           background:
-            "radial-gradient(circle, rgba(245, 166, 35, 0.08) 0%, transparent 70%)",
-          filter: "blur(90px)",
+            "radial-gradient(circle, rgba(245, 166, 35, 0.06) 0%, rgba(245, 166, 35, 0.02) 40%, transparent 70%)",
           zIndex: 0,
           pointerEvents: "none",
         }}

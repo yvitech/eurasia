@@ -18,8 +18,7 @@ export function TravelClosingCTA() {
             style={{
               position: "absolute",
               inset: 0,
-              opacity: 0.12,
-              filter: "blur(24px)",
+              opacity: 0.1,
               pointerEvents: "none",
               zIndex: 0,
             }}

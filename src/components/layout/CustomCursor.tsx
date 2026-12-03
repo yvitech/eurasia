@@ -1,13 +1,19 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion, useMotionValue, useReducedMotion, useSpring } from "framer-motion";
 
 export function CustomCursor() {
-  const [position, setPosition] = useState({ x: -100, y: -100 });
   const [isHovered, setIsHovered] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
   const shouldReduceMotion = useReducedMotion();
+
+  const rawX = useMotionValue(-100);
+  const rawY = useMotionValue(-100);
+  const dotX = useSpring(rawX, { stiffness: 1200, damping: 50, mass: 0.1 });
+  const dotY = useSpring(rawY, { stiffness: 1200, damping: 50, mass: 0.1 });
+  const haloX = useSpring(rawX, { stiffness: 450, damping: 28, mass: 0.4 });
+  const haloY = useSpring(rawY, { stiffness: 450, damping: 28, mass: 0.4 });
 
   useEffect(() => {
     if (typeof window === "undefined" || shouldReduceMotion) return;
@@ -17,7 +23,8 @@ export function CustomCursor() {
 
     const handleMouseMove = (e: MouseEvent) => {
       if (window.innerWidth < 1024) return;
-      setPosition({ x: e.clientX, y: e.clientY });
+      rawX.set(e.clientX);
+      rawY.set(e.clientY);
       setIsVisible((prev) => (prev ? prev : true));
     };
 
@@ -26,15 +33,12 @@ export function CustomCursor() {
 
     const handleInteractiveOver = (e: MouseEvent) => {
       const target = e.target as HTMLElement | null;
-      if (
+      const interactive = Boolean(
         target?.closest("a") ||
-        target?.closest("button") ||
-        target?.closest("[data-cursor-interactive]")
-      ) {
-        setIsHovered(true);
-      } else {
-        setIsHovered(false);
-      }
+          target?.closest("button") ||
+          target?.closest("[data-cursor-interactive]")
+      );
+      setIsHovered((prev) => (prev === interactive ? prev : interactive));
     };
 
     window.addEventListener("mousemove", handleMouseMove, { passive: true });
@@ -48,7 +52,7 @@ export function CustomCursor() {
       document.body.removeEventListener("mouseenter", handleMouseEnter);
       document.body.removeEventListener("mouseleave", handleMouseLeave);
     };
-  }, [shouldReduceMotion]);
+  }, [rawX, rawY, shouldReduceMotion]);
 
   if (shouldReduceMotion || !isVisible) return null;
 
@@ -56,44 +60,45 @@ export function CustomCursor() {
     <>
       {/* Precision center dot */}
       <motion.div
-        animate={{
-          x: position.x - 3,
-          y: position.y - 3,
-          opacity: isVisible ? 1 : 0,
-        }}
-        transition={{ type: "spring", stiffness: 1200, damping: 50, mass: 0.1 }}
         style={{
           position: "fixed",
           top: 0,
           left: 0,
+          x: dotX,
+          y: dotY,
+          translateX: "-50%",
+          translateY: "-50%",
           pointerEvents: "none",
           zIndex: 9999,
           borderRadius: "50%",
           backgroundColor: "var(--brand-teal-light)",
           width: 6,
           height: 6,
+          willChange: "transform",
         }}
       />
       {/* Outer subtle halo */}
       <motion.div
         animate={{
-          x: position.x - (isHovered ? 24 : 14),
-          y: position.y - (isHovered ? 24 : 14),
           width: isHovered ? 48 : 28,
           height: isHovered ? 48 : 28,
           borderColor: isHovered ? "rgba(245,166,35,0.7)" : "rgba(7,135,154,0.4)",
-          opacity: isVisible ? 1 : 0,
         }}
         transition={{ type: "spring", stiffness: 450, damping: 28, mass: 0.4 }}
         style={{
           position: "fixed",
           top: 0,
           left: 0,
+          x: haloX,
+          y: haloY,
+          translateX: "-50%",
+          translateY: "-50%",
           pointerEvents: "none",
           zIndex: 9998,
           borderRadius: "50%",
           border: "1px solid rgba(7,135,154,0.4)",
           backgroundColor: "rgba(7,135,154,0.06)",
+          willChange: "transform",
         }}
       />
     </>

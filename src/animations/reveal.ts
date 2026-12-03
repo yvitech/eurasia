@@ -71,13 +71,13 @@ export const scaleInVariants: Variants = {
 };
 
 export const blurRevealVariants: Variants = {
-  hidden: { opacity: 0, filter: "blur(10px)", y: 20 },
+  hidden: { opacity: 0, scale: 0.98, y: 16 },
   visible: (custom = 0) => ({
     opacity: 1,
-    filter: "blur(0px)",
+    scale: 1,
     y: 0,
     transition: {
-      duration: 0.75,
+      duration: 0.5,
       delay: custom,
       ease: EASINGS.smooth,
     },

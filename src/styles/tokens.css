@@ -64,20 +64,20 @@
      2. LIQUID GLASS SYSTEM TOKENS (3-LEVEL HIERARCHY)
      ============================================================ */
   /* Level 1: Subtle Glass */
-  --glass-lvl1-bg: rgba(9, 17, 46, 0.45);
+  --glass-lvl1-bg: rgba(9, 17, 46, 0.55);
   --glass-lvl1-border: rgba(255, 255, 255, 0.08);
-  --glass-lvl1-blur: 12px;
+  --glass-lvl1-blur: 8px;
 
   /* Level 2: Interactive Glass */
-  --glass-lvl2-bg: rgba(9, 17, 46, 0.7);
+  --glass-lvl2-bg: rgba(9, 17, 46, 0.78);
   --glass-lvl2-border: rgba(255, 255, 255, 0.14);
   --glass-lvl2-border-hover: rgba(7, 135, 154, 0.5);
-  --glass-lvl2-blur: 20px;
+  --glass-lvl2-blur: 10px;
 
   /* Level 3: Premium Floating Glass */
-  --glass-lvl3-bg: rgba(9, 17, 46, 0.88);
+  --glass-lvl3-bg: rgba(9, 17, 46, 0.92);
   --glass-lvl3-border: rgba(255, 255, 255, 0.22);
-  --glass-lvl3-blur: 28px;
+  --glass-lvl3-blur: 14px;
   --glass-lvl3-shadow: 0 24px 60px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.2);
 
   /* Legacy aliases for backward compatibility */
@@ -85,9 +85,9 @@
   --glass-dark-border: var(--glass-lvl2-border);
   --glass-dark-border-hover: var(--glass-lvl2-border-hover);
   --glass-dark-highlight: linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.02) 100%);
-  --glass-blur-sm: 12px;
-  --glass-blur-md: 20px;
-  --glass-blur-lg: 32px;
+  --glass-blur-sm: 8px;
+  --glass-blur-md: 10px;
+  --glass-blur-lg: 14px;
 
   --glass-light-bg: rgba(255, 255, 255, 0.85);
   --glass-light-border: rgba(7, 27, 92, 0.1);

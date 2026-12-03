@@ -10,9 +10,9 @@ export function GlobalNetworkCorridor() {
       style={{
         borderRadius: "24px",
         border: "1px solid rgba(255, 255, 255, 0.1)",
-        backgroundColor: "rgba(9, 17, 46, 0.65)",
-        backdropFilter: "blur(20px)",
-        WebkitBackdropFilter: "blur(20px)",
+        backgroundColor: "rgba(9, 17, 46, 0.78)",
+        backdropFilter: "blur(10px)",
+        WebkitBackdropFilter: "blur(10px)",
         padding: "clamp(1.75rem, 3.5vw, 2.5rem)",
         position: "relative",
         overflow: "hidden",
@@ -41,12 +41,11 @@ export function GlobalNetworkCorridor() {
           top: "50%",
           left: "50%",
           transform: "translate(-50%, -50%)",
-          width: "500px",
-          height: "240px",
+          width: "620px",
+          height: "320px",
           borderRadius: "50%",
           background:
-            "radial-gradient(ellipse, rgba(7, 135, 154, 0.14) 0%, transparent 70%)",
-          filter: "blur(70px)",
+            "radial-gradient(ellipse, rgba(7, 135, 154, 0.1) 0%, rgba(7, 135, 154, 0.03) 40%, transparent 70%)",
           pointerEvents: "none",
         }}
         aria-hidden="true"

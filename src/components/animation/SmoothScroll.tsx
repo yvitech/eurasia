@@ -12,21 +12,22 @@ export function SmoothScroll({ children }: SmoothScrollProps) {
   useEffect(() => {
     if (typeof window === "undefined") return;
     if (isPrefersReducedMotion()) return;
+    if (window.matchMedia("(pointer: coarse)").matches) return;
 
     const lenis = new Lenis({
-      duration: 1.15,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      lerp: 0.14,
       orientation: "vertical",
       gestureOrientation: "vertical",
       smoothWheel: true,
-      wheelMultiplier: 0.9,
-      touchMultiplier: 1.5,
+      wheelMultiplier: 1,
     });
 
-    let rafId: number;
+    let rafId = 0;
 
     function raf(time: number) {
-      lenis.raf(time);
+      if (!document.hidden) {
+        lenis.raf(time);
+      }
       rafId = requestAnimationFrame(raf);
     }
 

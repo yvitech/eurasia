@@ -21,15 +21,13 @@ export async function animateHeroEntrance(containerSelector: string) {
     elements,
     {
       opacity: 0,
-      y: 40,
-      filter: "blur(8px)",
+      y: 28,
     },
     {
       opacity: 1,
       y: 0,
-      filter: "blur(0px)",
-      duration: 1.1,
-      stagger: 0.15,
+      duration: 0.8,
+      stagger: 0.12,
       ease: "power3.out",
     }
   );

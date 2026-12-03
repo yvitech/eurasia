@@ -14,9 +14,9 @@ export function LocationCard({ location }: LocationCardProps) {
     <div
       style={{
         borderRadius: "24px",
-        backgroundColor: "rgba(9, 17, 46, 0.72)",
-        backdropFilter: "blur(20px)",
-        WebkitBackdropFilter: "blur(20px)",
+        backgroundColor: "rgba(9, 17, 46, 0.82)",
+        backdropFilter: "blur(10px)",
+        WebkitBackdropFilter: "blur(10px)",
         border: "1px solid rgba(255, 255, 255, 0.1)",
         padding: "clamp(1.25rem, 2.5vw, 1.75rem)",
         display: "flex",
