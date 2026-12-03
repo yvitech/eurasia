@@ -17,7 +17,7 @@ export function TravelStats() {
     {
       value: `${TRAVEL_DMC_DATA.keyHubs.length}`,
       label: "Strategic Operating Desks",
-      description: "Direct presence in the Netherlands, Vietnam, Bali, Hyderabad, and Japan",
+      description: "Direct presence in the Netherlands, Vietnam, Bali, Hyderabad, Japan, and South Korea",
       accent: "teal",
     },
     {

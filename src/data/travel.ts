@@ -66,5 +66,5 @@ export const TRAVEL_DMC_DATA = {
       description: "White-glove concierge arrangements, private charters, and exclusive access.",
     },
   ] as TravelService[],
-  keyHubs: ["Vietnam", "Bali", "Netherlands", "Hyderabad", "Japan"],
+  keyHubs: ["Vietnam", "Bali", "Netherlands", "Hyderabad", "Japan", "South Korea"],
 };

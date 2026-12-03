@@ -41,11 +41,19 @@ export const REGIONAL_HUBS: RegionalHub[] = [
     status: "active",
   },
   {
+    city: "Seoul",
+    country: "South Korea",
+    region: "Asia",
+    role: "East Asia Operations & Partner Liaison",
+    coordinates: { x: 795, y: 175 },
+    status: "active",
+  },
+  {
     city: "Tokyo",
     country: "Japan",
     region: "Asia",
     role: "East Asia Ground Operations & Partner Desk",
-    coordinates: { x: 845, y: 205 },
+    coordinates: { x: 865, y: 215 },
     status: "active",
   },
 ];
@@ -163,5 +171,22 @@ export const OFFICE_LOCATIONS: OfficeLocation[] = [
     mapEmbedUrl:
       "https://maps.google.com/maps?q=2-2-42+Harumi,+Chuo-ku,+Tokyo+104-0053,+Japan&t=&z=15&ie=UTF8&iwloc=&output=embed",
     mapTitle: "Google Maps location for Euro Asia Group Japan office",
+  },
+  {
+    id: "south-korea",
+    number: "06",
+    name: "South Korea",
+    city: "Seoul",
+    country: "South Korea",
+    region: "ASIA",
+    officeTitle: "South Korea Office",
+    address: "Seoul, South Korea",
+    addressLines: [
+      "Seoul, South Korea",
+      "Regional Operations Desk",
+    ],
+    mapEmbedUrl:
+      "https://maps.google.com/maps?q=Seoul,+South+Korea&t=&z=12&ie=UTF8&iwloc=&output=embed",
+    mapTitle: "Google Maps location for Euro Asia Group South Korea office",
   },
 ];

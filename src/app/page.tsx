@@ -1164,7 +1164,7 @@ export default function HomePage() {
                   marginBottom: "0.5rem",
                 }}
               >
-                5
+                6
               </span>
               <span
                 style={{
@@ -1185,7 +1185,7 @@ export default function HomePage() {
                   lineHeight: "1.5",
                 }}
               >
-                Direct regional presence in the Netherlands, Hyderabad, Vietnam, Bali, and Japan.
+                Direct regional presence in the Netherlands, Hyderabad, Vietnam, Bali, Japan, and South Korea.
               </p>
             </div>
 

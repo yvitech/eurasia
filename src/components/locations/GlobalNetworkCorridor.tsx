@@ -114,7 +114,7 @@ export function GlobalNetworkCorridor() {
         </div>
       </div>
 
-      {/* Five-Node Corridor Flow Diagram */}
+      {/* Six-Node Corridor Flow Diagram */}
       <FadeIn>
         <div
           style={{
@@ -247,6 +247,31 @@ export function GlobalNetworkCorridor() {
             </h4>
             <p style={{ fontSize: "0.75rem", color: "rgba(255, 255, 255, 0.65)", lineHeight: 1.5, margin: 0 }}>
               East Asia Ground Operations &amp; Partner Liaison
+            </p>
+          </div>
+
+          {/* Node 6: South Korea */}
+          <div
+            style={{
+              padding: "1.25rem",
+              borderRadius: "16px",
+              backgroundColor: "rgba(5, 8, 22, 0.55)",
+              border: "1px solid rgba(255, 255, 255, 0.06)",
+            }}
+          >
+            <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "0.5rem" }}>
+              <span style={{ fontSize: "0.6875rem", fontFamily: "var(--font-display)", fontWeight: 700, color: "var(--brand-gold)" }}>
+                06 / EAST ASIA
+              </span>
+              <span style={{ fontSize: "0.625rem", color: "var(--brand-teal-light)", textTransform: "uppercase", letterSpacing: "0.06em" }}>
+                Regional Desk
+              </span>
+            </div>
+            <h4 style={{ fontFamily: "var(--font-display)", fontSize: "1.1rem", fontWeight: 700, color: "#FFFFFF", marginBottom: "0.25rem" }}>
+              Seoul, South Korea
+            </h4>
+            <p style={{ fontSize: "0.75rem", color: "rgba(255, 255, 255, 0.65)", lineHeight: 1.5, margin: 0 }}>
+              East Asia Destination Coordination &amp; Partner Support
             </p>
           </div>
         </div>
