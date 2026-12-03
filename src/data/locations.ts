@@ -25,7 +25,7 @@ export const REGIONAL_HUBS: RegionalHub[] = [
     status: "active",
   },
   {
-    city: "Vietnam",
+    city: "Hanoi",
     country: "Vietnam",
     region: "Asia",
     role: "Southeast Asia Regional DMC & Ground Operations",
