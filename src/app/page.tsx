@@ -11,6 +11,7 @@ import { GlassCard } from "@/components/ui/GlassCard";
 import { FadeIn, SlideUp } from "@/components/animation/Reveal";
 import { PageTransition } from "@/components/animation/PageTransition";
 import { CinematicHero } from "@/components/sections/CinematicHero";
+import { TravelMomentsGallery } from "@/components/sections/TravelMomentsGallery";
 import { HEROES_DATA } from "@/data/heroes";
 import { BUSINESS_VERTICALS } from "@/data/verticals";
 import { TRAVEL_DMC_DATA } from "@/data/travel";
@@ -615,12 +616,62 @@ export default function HomePage() {
                       ))}
                     </div>
                   </div>
+
+                  {/* Destination Photography Strip */}
+                  <div
+                    style={{
+                      display: "grid",
+                      gridTemplateColumns: "repeat(3, 1fr)",
+                      gap: "0.65rem",
+                      paddingTop: "0.5rem",
+                    }}
+                  >
+                    {[
+                      {
+                        src: "/images/experiences/gili-beach-fun.jpg",
+                        alt: "Travelers on sunny Gili beach, Indonesia",
+                      },
+                      {
+                        src: "/images/experiences/hoi-an-lanterns.jpg",
+                        alt: "Hoi An lantern river cruise, Vietnam",
+                      },
+                      {
+                        src: "/images/experiences/amsterdam-canal-boats.jpg",
+                        alt: "Sunny Amsterdam canal boat cruise, Netherlands",
+                      },
+                    ].map((photo) => (
+                      <div
+                        key={photo.src}
+                        style={{
+                          position: "relative",
+                          aspectRatio: "16 / 10",
+                          borderRadius: "10px",
+                          overflow: "hidden",
+                          border: "1px solid rgba(255, 255, 255, 0.14)",
+                        }}
+                      >
+                        <Image
+                          src={photo.src}
+                          alt={photo.alt}
+                          fill
+                          loading="lazy"
+                          sizes="(max-width: 768px) 33vw, 180px"
+                          style={{ objectFit: "cover" }}
+                        />
+                      </div>
+                    ))}
+                  </div>
                 </div>
               </div>
             </SlideUp>
           </div>
         </PageContainer>
       </Section>
+
+      {/* ============================================================
+          SECTION 04B — REAL TRAVEL MOMENTS & EXPERIENCES
+          ============================================================ */}
+      <TravelMomentsGallery />
 
       {/* ============================================================
           SECTION 05 — GLOBAL PRESENCE (VERIFIED HUBS MATRIX)

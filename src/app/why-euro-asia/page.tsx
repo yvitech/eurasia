@@ -6,6 +6,8 @@ import { GlassCard } from "@/components/ui/GlassCard";
 import { Button } from "@/components/ui/Button";
 import { PageTransition } from "@/components/animation/PageTransition";
 import { CinematicHero } from "@/components/sections/CinematicHero";
+import { TravelMomentsGallery } from "@/components/sections/TravelMomentsGallery";
+import { TRAVEL_MOMENTS } from "@/data/experiences";
 import { HEROES_DATA } from "@/data/heroes";
 import { TRAVEL_DMC_DATA } from "@/data/travel";
 import { ShieldCheck, Award, Zap, HeartHandshake, Sparkles, TrendingUp } from "lucide-react";
@@ -91,6 +93,16 @@ export default function WhyEuroAsiaPage() {
           </div>
         </PageContainer>
       </Section>
+
+      <TravelMomentsGallery
+        id="why-travel-gallery"
+        theme="dark"
+        eyebrow="EXPERIENCE IN ACTION"
+        title="Travel & Hospitality"
+        titleHighlight="Captured Live"
+        description="Real destinations, coastal escapes, and city adventures supported by our ground teams."
+        moments={[TRAVEL_MOMENTS[0], TRAVEL_MOMENTS[4], TRAVEL_MOMENTS[3]]}
+      />
     </PageTransition>
   );
 }

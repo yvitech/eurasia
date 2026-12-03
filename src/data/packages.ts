@@ -123,8 +123,8 @@ export const DESTINATION_TILES: DestinationTile[] = [
     name: "South Korea",
     countryLabel: "East Asia",
     tagline: "Seoul, Busan & Jeju Island",
-    image: "/images/packages/south-korea-seoul.jpg",
-    alt: "Seoul night skyline and Han River waterfront, South Korea",
+    image: "/images/packages/south-korea-seoul.webp",
+    alt: "Visitors walking through Gyeongbokgung Palace amid spring blossoms in Seoul, South Korea",
     filterKey: "South Korea",
     hasPublishedPackages: true,
   },
@@ -198,7 +198,8 @@ export const TRAVEL_PACKAGES: TravelPackage[] = [
     cardImage: "/images/packages/japan-tokyo-fuji.jpg",
     gallery: [
       "/images/packages/japan-tokyo-fuji.jpg",
-      "/images/packages/japan-cherry-blossom.jpg",
+      "/images/experiences/dotonbori-osaka.jpg",
+      "/images/experiences/shibuya-tokyo.jpg",
     ],
     imageAlt: "Tokyo skyscraper skyline with Mount Fuji in the background, Japan",
     overview:
@@ -286,7 +287,8 @@ export const TRAVEL_PACKAGES: TravelPackage[] = [
     cardImage: "/images/packages/japan-cherry-blossom.jpg",
     gallery: [
       "/images/packages/japan-cherry-blossom.jpg",
-      "/images/packages/japan-tokyo-fuji.jpg",
+      "/images/experiences/dotonbori-osaka.jpg",
+      "/images/experiences/shibuya-tokyo.jpg",
     ],
     imageAlt: "Chureito Pagoda surrounded by cherry blossoms with Mount Fuji behind, Japan",
     overview:
@@ -433,14 +435,14 @@ export const TRAVEL_PACKAGES: TravelPackage[] = [
     status: "Upcoming",
     published: true,
     featured: true,
-    heroImage: "/images/locations/sebastian-pena-lambarri-U_i6h9Y50wQ-unsplash.jpg",
-    cardImage: "/images/locations/sebastian-pena-lambarri-U_i6h9Y50wQ-unsplash.jpg",
+    heroImage: "/images/experiences/gili-beach-fun.jpg",
+    cardImage: "/images/experiences/gili-beach-fun.jpg",
     gallery: [
+      "/images/experiences/gili-beach-fun.jpg",
       "/images/locations/sebastian-pena-lambarri-U_i6h9Y50wQ-unsplash.jpg",
       "/images/locations/alec-favale-Bi_5VsaOLnI-unsplash.jpg",
-      "/images/locations/niklas-weiss--2WlTWZLnRc-unsplash.jpg",
     ],
-    imageAlt: "Pura Ulun Danu Bratan temple on tranquil waters in Bali, Indonesia",
+    imageAlt: "Travelers enjoying crystal-clear beach waters in Gili Trawangan, Indonesia",
     overview:
       "A 6-night / 7-day year-end island journey combining Bali's jungle sanctuary and beachfront resorts with two nights on Gili Trawangan, fast-boat transfers, private tours, and Ubud sightseeing.",
     highlights: [
@@ -559,9 +561,13 @@ export const TRAVEL_PACKAGES: TravelPackage[] = [
     status: "Requires Confirmation",
     published: true,
     featured: true,
-    heroImage: "/images/packages/south-korea-seoul.jpg",
-    cardImage: "/images/packages/south-korea-seoul.jpg",
-    imageAlt: "Illuminated Seoul skyline and Lotte World Tower reflecting on the Han River, South Korea",
+    heroImage: "/images/packages/south-korea-seoul.webp",
+    cardImage: "/images/packages/south-korea-seoul.webp",
+    gallery: [
+      "/images/packages/south-korea-seoul.webp",
+      "/images/packages/south-korea-seoul.jpg",
+    ],
+    imageAlt: "Visitors walking through Gyeongbokgung Palace with spring blossoms in Seoul, South Korea",
     overview:
       "An 8-night / 9-day South Korea itinerary spanning Seoul (4 nights), Busan (2 nights), and Jeju Island (2 nights), inclusive of international economy return airfare, domestic flights, hotel accommodations, daily breakfast, and guided sightseeing.",
     highlights: [
@@ -615,6 +621,11 @@ export const TRAVEL_PACKAGES: TravelPackage[] = [
     featured: false,
     heroImage: "/images/packages/dubai-skyline.jpg",
     cardImage: "/images/packages/dubai-skyline.jpg",
+    gallery: [
+      "/images/packages/dubai-skyline.jpg",
+      "/images/experiences/dubai-desert-safari.jpg",
+      "/images/packages/dubai-marina.webp",
+    ],
     imageAlt: "Burj Khalifa and Dubai skyline across the water at sunset, UAE",
     overview:
       "A 4-night / 5-day Dubai getaway anchored at Citymax Bur Dubai on a breakfast basis, featuring private airport transfers, Marina Dhow Cruise with dinner, Dubai & Abu Dhabi city tours (including the BAPS Temple), Burj Khalifa 124th Floor entry, and a Desert Safari with BBQ dinner.",
@@ -678,6 +689,7 @@ export const TRAVEL_PACKAGES: TravelPackage[] = [
     cardImage: "/images/locations/marina-lobato-kG7pOXbBfNs-unsplash.jpg",
     gallery: [
       "/images/locations/marina-lobato-kG7pOXbBfNs-unsplash.jpg",
+      "/images/experiences/hoi-an-lanterns.jpg",
       "/images/locations/ruslan-bardash-8MhejqEghLk-unsplash.jpg",
     ],
     imageAlt: "Ha Long Bay emerald waters and limestone karsts, Vietnam",

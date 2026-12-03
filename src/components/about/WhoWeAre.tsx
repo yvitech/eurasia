@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import { FadeIn, SlideUp } from "@/components/animation/Reveal";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { Section } from "@/components/layout/Section";
@@ -157,6 +158,53 @@ export function WhoWeAre() {
                   <span style={{ fontSize: "0.8125rem", color: "rgba(255, 255, 255, 0.85)", fontWeight: 500 }}>
                     Cross-Border Fluency
                   </span>
+                </div>
+              </div>
+
+              {/* Real Europe & Asia Travel Photography */}
+              <div
+                style={{
+                  display: "grid",
+                  gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+                  gap: "1rem",
+                  marginTop: "0.5rem",
+                }}
+              >
+                <div
+                  style={{
+                    position: "relative",
+                    aspectRatio: "16 / 10",
+                    borderRadius: "12px",
+                    overflow: "hidden",
+                    border: "1px solid rgba(255, 255, 255, 0.12)",
+                  }}
+                >
+                  <Image
+                    src="/images/experiences/amsterdam-canal-boats.jpg"
+                    alt="Boat ride along sunny Amsterdam canal beside outdoor cafes"
+                    fill
+                    loading="lazy"
+                    sizes="(max-width: 768px) 100vw, 320px"
+                    style={{ objectFit: "cover" }}
+                  />
+                </div>
+                <div
+                  style={{
+                    position: "relative",
+                    aspectRatio: "16 / 10",
+                    borderRadius: "12px",
+                    overflow: "hidden",
+                    border: "1px solid rgba(255, 255, 255, 0.12)",
+                  }}
+                >
+                  <Image
+                    src="/images/experiences/hoi-an-lanterns.jpg"
+                    alt="Evening lantern boats on the river in Hoi An, Vietnam"
+                    fill
+                    loading="lazy"
+                    sizes="(max-width: 768px) 100vw, 320px"
+                    style={{ objectFit: "cover" }}
+                  />
                 </div>
               </div>
             </div>

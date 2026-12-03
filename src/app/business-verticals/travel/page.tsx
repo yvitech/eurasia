@@ -10,6 +10,7 @@ import { TravelStats } from "@/components/travel/TravelStats";
 import { TravelImmersiveBanner } from "@/components/travel/TravelImmersiveBanner";
 import { TravelWhyDMC } from "@/components/travel/TravelWhyDMC";
 import { TravelClosingCTA } from "@/components/travel/TravelClosingCTA";
+import { TravelMomentsGallery } from "@/components/sections/TravelMomentsGallery";
 
 export const metadata: Metadata = constructMetadata({
   title: "Travel & Tourism | Euro Asia Travel & Events DMC",
@@ -44,6 +45,9 @@ export default function TravelVerticalPage() {
 
       {/* SECTION 8 — WHY EURO ASIA FOR TRAVEL */}
       <TravelWhyDMC />
+
+      {/* SECTION 8B — REAL TRAVEL MOMENTS */}
+      <TravelMomentsGallery id="travel-moments-gallery" theme="dark" />
 
       {/* SECTION 9 — FINAL CLOSING CTA */}
       <TravelClosingCTA />

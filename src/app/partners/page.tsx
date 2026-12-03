@@ -6,6 +6,8 @@ import { GlassCard } from "@/components/ui/GlassCard";
 import { Button } from "@/components/ui/Button";
 import { PageTransition } from "@/components/animation/PageTransition";
 import { CinematicHero } from "@/components/sections/CinematicHero";
+import { TravelMomentsGallery } from "@/components/sections/TravelMomentsGallery";
+import { TRAVEL_MOMENTS } from "@/data/experiences";
 import { HEROES_DATA } from "@/data/heroes";
 import { PARTNER_ECOSYSTEM } from "@/data/partners";
 import { Handshake } from "lucide-react";
@@ -101,6 +103,16 @@ export default function PartnersPage() {
           </div>
         </PageContainer>
       </Section>
+
+      <TravelMomentsGallery
+        id="partner-destinations"
+        theme="dark"
+        eyebrow="DESTINATION PARTNERSHIPS"
+        title="Hospitality & On-Ground"
+        titleHighlight="Experiences"
+        description="Real-world hotels, river cruises, and cultural venues delivered with our international partner network."
+        moments={[TRAVEL_MOMENTS[2], TRAVEL_MOMENTS[1], TRAVEL_MOMENTS[5]]}
+      />
     </PageTransition>
   );
 }

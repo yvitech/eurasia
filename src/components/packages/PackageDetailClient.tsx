@@ -365,6 +365,54 @@ export function PackageDetailClient({ pkg }: PackageDetailClientProps) {
                 )}
               </div>
 
+              {pkg.gallery && pkg.gallery.length > 0 && (
+                <div className="ea-pkg-panel">
+                  <span className="eyebrow eyebrow-gold" style={{ marginBottom: "0.4rem" }}>
+                    EXPERIENCE GALLERY
+                  </span>
+                  <h2
+                    style={{
+                      fontFamily: "var(--font-display)",
+                      fontSize: "1.35rem",
+                      fontWeight: 700,
+                      color: "#FFFFFF",
+                      marginBottom: "1rem",
+                    }}
+                  >
+                    Destination Highlights
+                  </h2>
+                  <div
+                    style={{
+                      display: "grid",
+                      gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))",
+                      gap: "0.9rem",
+                    }}
+                  >
+                    {pkg.gallery.map((imgSrc, idx) => (
+                      <div
+                        key={imgSrc}
+                        style={{
+                          position: "relative",
+                          aspectRatio: "16 / 10",
+                          borderRadius: "10px",
+                          overflow: "hidden",
+                          border: "1px solid rgba(255, 255, 255, 0.1)",
+                        }}
+                      >
+                        <Image
+                          src={imgSrc}
+                          alt={`${pkg.title} highlight ${idx + 1}`}
+                          fill
+                          loading="lazy"
+                          sizes="(max-width: 768px) 100vw, 280px"
+                          style={{ objectFit: "cover" }}
+                        />
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               {/* 8. DAY-WISE ITINERARY */}
               <div id="itinerary" className="ea-pkg-panel">
                 <span className="eyebrow eyebrow-gold" style={{ marginBottom: "0.4rem" }}>
