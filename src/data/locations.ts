@@ -180,13 +180,14 @@ export const OFFICE_LOCATIONS: OfficeLocation[] = [
     country: "South Korea",
     region: "ASIA",
     officeTitle: "South Korea Office",
-    address: "Seoul, South Korea",
+    address: "91, Saemunan-ro, Jongno-gu, Seoul, Republic of Korea",
     addressLines: [
-      "Seoul, South Korea",
-      "Regional Operations Desk",
+      "91, Saemunan-ro",
+      "Jongno-gu, Seoul",
+      "Republic of Korea",
     ],
     mapEmbedUrl:
-      "https://maps.google.com/maps?q=Seoul,+South+Korea&t=&z=12&ie=UTF8&iwloc=&output=embed",
+      "https://maps.google.com/maps?q=91,+Saemunan-ro,+Jongno-gu,+Seoul,+Republic+of+Korea&t=&z=15&ie=UTF8&iwloc=&output=embed",
     mapTitle: "Google Maps location for Euro Asia Group South Korea office",
   },
 ];
