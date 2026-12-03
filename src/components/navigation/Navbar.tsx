@@ -8,34 +8,35 @@ import { ChevronDown, Menu } from "lucide-react";
 import { MAIN_NAVIGATION, PRIMARY_CTA } from "@/data/navigation";
 import { MagneticButton } from "@/components/ui/MagneticButton";
 import { MegaMenu } from "./MegaMenu";
+import { PackagesMenu } from "./PackagesMenu";
 import { MobileNav } from "./MobileNav";
 import { cn } from "@/lib/utils";
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
-  const [megaMenuOpen, setMegaMenuOpen] = useState(false);
+  const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const pathname = usePathname();
   const closeTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
-  const handleMenuMouseEnter = () => {
+  const handleMenuMouseEnter = (href: string) => {
     if (closeTimeoutRef.current) {
       clearTimeout(closeTimeoutRef.current);
       closeTimeoutRef.current = null;
     }
-    setMegaMenuOpen(true);
+    setActiveDropdown(href);
   };
 
   const handleMenuMouseLeave = () => {
     closeTimeoutRef.current = setTimeout(() => {
-      setMegaMenuOpen(false);
+      setActiveDropdown(null);
     }, 250);
   };
 
   const [prevPathname, setPrevPathname] = useState(pathname);
   if (prevPathname !== pathname) {
     setPrevPathname(pathname);
-    setMegaMenuOpen(false);
+    setActiveDropdown(null);
   }
 
   useEffect(() => {
@@ -52,12 +53,15 @@ export function Navbar() {
     };
   }, []);
 
+  const verticalsOpen = activeDropdown === "/business-verticals/";
+  const packagesOpen = activeDropdown === "/packages/";
+
   return (
     <>
-      {megaMenuOpen && (
+      {activeDropdown && (
         <div
           className="ea-mega-backdrop"
-          onClick={() => setMegaMenuOpen(false)}
+          onClick={() => setActiveDropdown(null)}
           aria-hidden="true"
         />
       )}
@@ -76,7 +80,7 @@ export function Navbar() {
               className="ea-brand-lockup"
               aria-label="Euro Asia Group"
               onClick={() => {
-                setMegaMenuOpen(false);
+                setActiveDropdown(null);
                 setMobileMenuOpen(false);
               }}
             >
@@ -101,13 +105,44 @@ export function Navbar() {
                   item.href === "/"
                     ? pathname === "/"
                     : pathname?.startsWith(item.href);
+                const isMenuOpen = activeDropdown === item.href;
+
+                if (hasDropdown && item.href === "/packages/") {
+                  return (
+                    <div
+                      key={item.href}
+                      className="ea-nav-item"
+                      onMouseEnter={() => handleMenuMouseEnter(item.href)}
+                      onMouseLeave={handleMenuMouseLeave}
+                    >
+                      <Link
+                        href={item.href}
+                        onClick={() => setActiveDropdown(null)}
+                        aria-expanded={isMenuOpen}
+                        className={cn(
+                          "ea-nav-link",
+                          (isActive || isMenuOpen) && "ea-nav-link--active"
+                        )}
+                      >
+                        <span>{item.label}</span>
+                        <ChevronDown
+                          size={14}
+                          className={cn(
+                            "transition-transform duration-200",
+                            isMenuOpen && "rotate-180"
+                          )}
+                        />
+                      </Link>
+                    </div>
+                  );
+                }
 
                 if (hasDropdown) {
                   return (
                     <div
                       key={item.href}
                       className="ea-nav-item"
-                      onMouseEnter={handleMenuMouseEnter}
+                      onMouseEnter={() => handleMenuMouseEnter(item.href)}
                       onMouseLeave={handleMenuMouseLeave}
                     >
                       <button
@@ -117,12 +152,14 @@ export function Navbar() {
                             clearTimeout(closeTimeoutRef.current);
                             closeTimeoutRef.current = null;
                           }
-                          setMegaMenuOpen((prev) => !prev);
+                          setActiveDropdown((prev) =>
+                            prev === item.href ? null : item.href
+                          );
                         }}
-                        aria-expanded={megaMenuOpen}
+                        aria-expanded={isMenuOpen}
                         className={cn(
                           "ea-nav-link",
-                          (isActive || megaMenuOpen) && "ea-nav-link--active"
+                          (isActive || isMenuOpen) && "ea-nav-link--active"
                         )}
                       >
                         <span>{item.label}</span>
@@ -130,7 +167,7 @@ export function Navbar() {
                           size={14}
                           className={cn(
                             "transition-transform duration-200",
-                            megaMenuOpen && "rotate-180"
+                            isMenuOpen && "rotate-180"
                           )}
                         />
                       </button>
@@ -142,7 +179,7 @@ export function Navbar() {
                   <Link
                     key={item.href}
                     href={item.href}
-                    onClick={() => setMegaMenuOpen(false)}
+                    onClick={() => setActiveDropdown(null)}
                     className={cn(
                       "ea-nav-link",
                       isActive && "ea-nav-link--active"
@@ -178,11 +215,17 @@ export function Navbar() {
           </div>
         </div>
 
-        {/* 5. Mega Menu: Positioned directly below navbar, matching the navbar width */}
+        {/* 5. Mega Menus */}
         <MegaMenu
-          isOpen={megaMenuOpen}
-          onClose={() => setMegaMenuOpen(false)}
-          onMouseEnter={handleMenuMouseEnter}
+          isOpen={verticalsOpen}
+          onClose={() => setActiveDropdown(null)}
+          onMouseEnter={() => handleMenuMouseEnter("/business-verticals/")}
+          onMouseLeave={handleMenuMouseLeave}
+        />
+        <PackagesMenu
+          isOpen={packagesOpen}
+          onClose={() => setActiveDropdown(null)}
+          onMouseEnter={() => handleMenuMouseEnter("/packages/")}
           onMouseLeave={handleMenuMouseLeave}
         />
       </header>

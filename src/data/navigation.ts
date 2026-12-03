@@ -1,3 +1,5 @@
+import { PUBLISHED_PACKAGES } from "./packages";
+
 export interface NavItem {
   label: string;
   href: string;
@@ -44,6 +46,24 @@ export const MAIN_NAVIGATION: NavItem[] = [
     ],
   },
   {
+    label: "Travel Packages",
+    href: "/packages/",
+    description: "Curated international holidays and fixed-departure journeys.",
+    children: [
+      {
+        label: "All Packages",
+        href: "/packages/",
+        description: "Explore all curated international holiday itineraries.",
+        badge: "Overview",
+      },
+      ...PUBLISHED_PACKAGES.map((pkg) => ({
+        label: pkg.title,
+        href: `/packages/${pkg.slug}/`,
+        description: `${pkg.duration} • ${pkg.destination}`,
+      })),
+    ],
+  },
+  {
     label: "Global Presence",
     href: "/global-presence/",
     description: "International network across key Asian and European hubs.",
@@ -73,6 +93,7 @@ export const PRIMARY_CTA: NavItem = {
 export const FOOTER_LINKS = {
   verticals: [
     { label: "Travel & Tourism", href: "/business-verticals/travel/" },
+    { label: "Travel Packages", href: "/packages/" },
     { label: "Education", href: "/business-verticals/education/" },
     { label: "Healthcare", href: "/business-verticals/healthcare/" },
     { label: "Charter Flights", href: "/business-verticals/charter-flights/" },

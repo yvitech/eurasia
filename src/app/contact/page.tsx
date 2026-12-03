@@ -2,13 +2,13 @@ import { Metadata } from "next";
 import { constructMetadata } from "@/lib/seo";
 import { PageContainer } from "@/components/layout/PageContainer";
 import { Section } from "@/components/layout/Section";
-import { Button } from "@/components/ui/Button";
 import { PageTransition } from "@/components/animation/PageTransition";
 import { CinematicHero } from "@/components/sections/CinematicHero";
+import { ContactForm } from "@/components/forms/ContactForm";
 import { HEROES_DATA } from "@/data/heroes";
 import { COMPANY_DATA } from "@/data/company";
 import { REGIONAL_HUBS } from "@/data/locations";
-import { Mail, Phone, MapPin, Building2, Send } from "lucide-react";
+import { Mail, Phone, MapPin, Building2 } from "lucide-react";
 
 export const metadata: Metadata = constructMetadata({
   title: "Contact Us",
@@ -218,81 +218,16 @@ export default function ContactPage() {
               </div>
             </div>
 
-            {/* Static Inquiry Interface */}
+            {/* Corporate Inquiry Interface */}
             <div className="ea-form-card">
               <h3 className="text-h3" style={{ color: "#FFFFFF", marginBottom: "0.5rem" }}>
                 Send a Direct Message
               </h3>
               <p style={{ fontSize: "0.8125rem", color: "rgba(255, 255, 255, 0.6)", marginBottom: "2rem" }}>
-                Client-side static contact trigger directing directly to our corporate email dispatch.
+                Submit your enquiry directly to our corporate coordination desk.
               </p>
 
-              <form
-                action={`mailto:${COMPANY_DATA.contact.email}`}
-                method="GET"
-                style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}
-              >
-                <div className="ea-form-grid ea-form-grid--2col">
-                  <div className="ea-form-group">
-                    <label className="ea-form-label">
-                      Full Name
-                    </label>
-                    <input
-                      type="text"
-                      name="name"
-                      required
-                      placeholder="e.g. Eleanor Vance"
-                      className="ea-input"
-                    />
-                  </div>
-                  <div className="ea-form-group">
-                    <label className="ea-form-label">
-                      Organization
-                    </label>
-                    <input
-                      type="text"
-                      name="company"
-                      placeholder="e.g. Global Ventures Ltd"
-                      className="ea-input"
-                    />
-                  </div>
-                </div>
-
-                <div className="ea-form-group">
-                  <label className="ea-form-label">
-                    Division of Interest
-                  </label>
-                  <select
-                    name="subject"
-                    className="ea-select"
-                  >
-                    <option value="General Corporate Inquiry">General Corporate Inquiry</option>
-                    <option value="Travel & Tourism DMC Request">
-                      Travel &amp; Tourism (Euro Asia Travel &amp; Events DMC)
-                    </option>
-                    <option value="Education Division Interest">Education Division</option>
-                    <option value="Healthcare Division Interest">Healthcare Division</option>
-                    <option value="Strategic Partnership Proposal">Strategic Partnership Proposal</option>
-                  </select>
-                </div>
-
-                <div className="ea-form-group">
-                  <label className="ea-form-label">
-                    Inquiry Details
-                  </label>
-                  <textarea
-                    name="body"
-                    rows={4}
-                    required
-                    placeholder="Outline your scope, destination, or partnership requirements..."
-                    className="ea-textarea"
-                  />
-                </div>
-
-                <Button type="submit" variant="primary" size="lg" className="ea-w-full ea-justify-center">
-                  Transmit Corporate Inquiry <Send size={16} />
-                </Button>
-              </form>
+              <ContactForm />
             </div>
           </div>
         </PageContainer>
